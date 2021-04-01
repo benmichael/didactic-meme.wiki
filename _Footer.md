@@ -1,1 +1,1 @@
-Boot
+[![Discord](https://img.shields.io/discord/478456551904903168.svg?style=for-the-badge)](https://discord.gg/EkeRu8ukNs)
